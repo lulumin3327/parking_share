@@ -1,0 +1,99 @@
+/* style.css */
+
+/* --- 通用設定 --- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e; /* 深色背景 */
+    color: #cccccc; /* 淺灰色字體 */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #4ec9b0; /* 青綠色標題，與 VS Code 類似 */
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+a {
+    color: #569cd6; /* 藍色連結 */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #d7ba7d; /* 懸停時的強調色 */
+    text-decoration: underline;
+}
+
+/* --- 容器佈局 --- */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background-color: #252526; /* 略淺的內容區背景 */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* --- 表單/輸入欄位 --- */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="time"],
+select,
+button {
+    background-color: #3c3c3c; /* 深灰色輸入背景 */
+    color: #cccccc;
+    border: 1px solid #5a5a5a;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+    box-sizing: border-box; /* 確保 padding 不會增加寬度 */
+    width: 100%; /* 讓表單元素佔滿父容器 */
+    max-width: 400px;
+}
+
+button[type="submit"] {
+    background-color: #007acc; /* 藍色按鈕 */
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    max-width: 400px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #005f99;
+}
+
+/* --- 訊息提示 --- */
+.message {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.message.success {
+    background-color: #2e4d2e;
+    color: #85c885;
+    border: 1px solid #4a664a;
+}
+
+.message.error {
+    background-color: #4d2e2e;
+    color: #ff8585;
+    border: 1px solid #664a4a;
+}
+
+/* --- 導航區塊 --- */
+.nav-section {
+    padding: 15px 0;
+    margin-top: 20px;
+    border-top: 1px dashed #333;
+}
+.nav-section p {
+    margin: 5px 0;
+}
